@@ -194,6 +194,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(26,103,196,.25);b
 .site-footer{background:var(--navy);color:#bcd0e8;padding-top:46px;font-size:.96rem}
 .site-footer a{color:#eaf2fc;display:block;text-decoration:none;margin-bottom:6px}
 .site-footer a:hover{text-decoration:underline}
+.site-footer a.inl{display:inline}
 .site-footer p{margin:0 0 6px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1.2fr 1fr 1fr;gap:32px;padding-bottom:32px}
 .foot-grid>div+div{border-left:1px solid rgba(255,255,255,.14);padding-left:28px}
