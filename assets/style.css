@@ -22,6 +22,8 @@ p{margin:0 0 1em}
 /* Nút */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .12s,background .15s;white-space:nowrap}
 .btn:active{transform:translateY(1px)}
+.bi{display:inline-grid;place-items:center;width:20px;height:20px}
+.bi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .btn-call{background:#e9790a;color:#fff}
 .btn-call:hover{background:#cf6a05}
 .btn-ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
@@ -65,7 +67,7 @@ p{margin:0 0 1em}
 .hero h1 .accent{color:var(--amber);display:inline-block;margin-top:.1em}
 .hero .lead{font-size:1.15rem;color:#d9e7f7;max-width:54ch}
 .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
-.hero.has-photo{background-image:linear-gradient(90deg,rgba(7,36,78,.96) 0%,rgba(8,44,92,.82) 45%,rgba(10,50,105,.15) 100%),var(--hero-img);background-size:cover;background-position:right center;min-height:470px;display:flex;align-items:center}
+.hero.has-photo{background-image:linear-gradient(90deg,rgba(10,52,120,.92) 0%,rgba(14,70,150,.68) 38%,rgba(20,90,180,.12) 68%,rgba(20,90,180,0) 100%),var(--hero-img);background-size:cover;background-position:70% 35%;min-height:430px;display:flex;align-items:center}
 .hero.has-photo .hero-grid{grid-template-columns:1fr;width:min(1120px,100% - 40px);margin-inline:auto}
 .hero.has-photo .hero-copy{max-width:min(600px,56%)}
 .hero.has-photo h1{font-size:clamp(1.8rem,3.6vw,2.7rem)}
@@ -167,7 +169,10 @@ details p{color:var(--muted)}
 .cta-band p{color:#d3e3f5}
 .cta-band .cta-row{justify-content:center}
 .cta-strip{background:linear-gradient(100deg,var(--navy),var(--navy-2) 70%,#1a67c4);color:#fff;padding:30px 0}
-.cta-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-in{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.cta-txt{flex:1 1 320px}
+.cta-ico{flex:0 0 auto;display:grid;place-items:center;width:78px;height:78px;padding-right:22px;border-right:1px solid rgba(255,255,255,.35)}
+.cta-ico svg{width:56px;height:56px;fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .cta-strip h2{color:#fff;margin:0 0 4px;font-size:clamp(1.2rem,2.4vw,1.55rem);text-transform:uppercase}
 .cta-strip p{margin:0;color:#d3e3f5}
 
