@@ -1,10 +1,11 @@
 /* Giao diện theo mẫu GPT (mau/mau-gpt.png).
-   Mọi số đo tính bằng rem trên khổ mẫu rộng 1440 (90rem): màn hình rộng hơn thì phóng đều, giữ đúng tỉ lệ mẫu. */
+   Mọi số đo tính bằng rem trên khổ mẫu rộng 1440 (90rem): phóng đều theo bề ngang tới khổ 1575 thì dừng (rem tối đa 17.5px),
+   màn hình rộng hơn nữa thì nội dung nằm giữa, dải màu và ảnh đầu trang vẫn tràn hai bên. */
 :root{--navy:#042a5c;--blue:#043a7c;--mark:#0b4a94;--or:#ff7a12;--or2:#ff9f1c;--ink:#17294a;--muted:#51617a;--line:#d5deeb;--bg:#f4f7fc;
 --font:Roboto,"Segoe UI",Arial,sans-serif;--logo:Montserrat,Roboto,Arial,sans-serif}
 *{box-sizing:border-box}
 html{font-size:16px;scroll-behavior:smooth;scroll-padding-top:7rem}
-@media(min-width:1001px){html{font-size:clamp(11px,calc(100vw/90),29px)}}
+@media(min-width:1001px){html{font-size:clamp(11px,calc(100vw/90),17.5px)}}
 body{margin:0;font-family:var(--font);font-stretch:92%;color:var(--ink);background:#fcfdff;line-height:1.6;font-size:1.12rem;-webkit-text-size-adjust:100%}
 img,svg{max-width:100%}
 svg{fill:currentColor}
@@ -127,7 +128,7 @@ p{margin:0 0 1em}
 
 /* Dải kêu gọi */
 .cta-strip{position:relative;background:linear-gradient(90deg,var(--blue) 0,#04407f 55%,#0a5cab 78%,#064a90 100%);color:#fff;border-bottom:.45rem solid #fff;overflow:hidden}
-.cta-strip::before{content:"";position:absolute;top:0;bottom:0;left:41rem;width:34rem;background:url(img/thanh-pho.jpg) 50% 66%/34rem auto;mix-blend-mode:screen;opacity:.8;-webkit-mask:linear-gradient(90deg,transparent 38%,#000 58%,#000 84%,transparent 100%);mask:linear-gradient(90deg,transparent 38%,#000 58%,#000 84%,transparent 100%)}
+.cta-strip::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 4rem);width:34rem;background:url(img/thanh-pho.jpg) 50% 66%/34rem auto;mix-blend-mode:screen;opacity:.8;-webkit-mask:linear-gradient(90deg,transparent 38%,#000 58%,#000 84%,transparent 100%);mask:linear-gradient(90deg,transparent 38%,#000 58%,#000 84%,transparent 100%)}
 .cta-in{position:relative;height:7.1rem;padding:0 4.2rem 0 5.1rem;display:flex;align-items:center}
 .cta-ico{display:flex;align-items:center;height:4.3rem;padding-right:2.95rem;margin-right:2.25rem;border-right:.1rem solid rgba(255,255,255,.75)}
 .cta-ico svg{width:6.5rem;height:4.2rem}
@@ -163,6 +164,15 @@ svg.line{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;str
 .ft-bot em{font-style:normal;opacity:.6;font-size:.95rem;margin-left:.6rem}
 .ft-pol{display:flex;align-items:center;gap:1.1rem;font-size:1.06rem}
 .ft-pol i{height:1rem;border-left:.1rem solid #fff}
+
+/* Nội dung không rộng quá khổ mẫu, nằm giữa màn hình */
+.tb-in,.hd-in,.hero-in,.tr-in,.home-s,.cta-in,.ft-grid,.ft-bot>div{max-width:90rem;margin-left:auto;margin-right:auto}
+@media(min-width:1576px){
+  .slide{background-color:#032a5e;background-repeat:no-repeat;background-size:106rem auto;background-position:100% 5%}
+  .slide::after{background:linear-gradient(90deg,#032a5e 0,#032a5e calc(100% - 105.5rem),rgba(4,50,110,.86) calc(100% - 88rem),rgba(6,66,138,.42) calc(100% - 70rem),rgba(6,70,145,0) calc(100% - 55rem))}
+  .slide.s2,.slide.s3{background-size:75rem auto;background-position:100% 45%}
+  .slide.s2::after,.slide.s3::after{background:linear-gradient(90deg,#04306e 0,#04306e calc(100% - 74.5rem),rgba(4,50,110,.8) calc(100% - 67rem),rgba(6,66,138,.3) calc(100% - 58rem),rgba(6,70,145,0) calc(100% - 50rem))}
+}
 
 /* Trang trong */
 .wrap{width:min(72rem,100% - 2.5rem);margin-inline:auto}
