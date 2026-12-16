@@ -66,3 +66,21 @@
     }
   });
 })();
+
+// Chuyển ảnh đầu trang theo ba chấm
+(function () {
+  var s = document.querySelectorAll('.hero .slide'), d = document.querySelectorAll('.hero .dots button');
+  if (s.length < 2 || s.length !== d.length) return;
+  var i = 0, t;
+  function go(n) {
+    s[i].classList.remove('on'); d[i].classList.remove('on');
+    i = (n + s.length) % s.length;
+    s[i].classList.add('on'); d[i].classList.add('on');
+  }
+  function run() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    clearInterval(t); t = setInterval(function () { go(i + 1); }, 12000);
+  }
+  d.forEach(function (b, n) { b.addEventListener('click', function () { go(n); run(); }); });
+  run();
+})();

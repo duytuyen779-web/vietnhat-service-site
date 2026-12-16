@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" role="img" aria-label="Việt Nhất Service">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a3d8f"/>
-      <stop offset="1" stop-color="#1f7ad6"/>
-    </linearGradient>
-  </defs>
-  <path d="M6 14 L19 47 L31 14" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 47 V14 L53 47 V14" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M22 9 C38 -1 56 2 61 19" fill="none" stroke="#f7941d" stroke-width="5" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 28 530 294" role="img" aria-label="Việt Nhất Service"><g fill="#0b4a94"><path d="M30 85H108L178 222L248 85H318L402 184L364 221L283 128L203 299H139Z"/><path d="M378 85H484L429 174C428 140 412 108 378 85Z"/></g><path fill="#ff8a1a" d="M350 76C430 34 502 26 532 45C562 66 556 112 540 146L428 301H378L354 257C300 290 230 320 153 318C215 308 290 275 350 234C424 183 482 130 496 90C506 56 470 45 430 50C400 54 375 63 350 76Z"/></svg>
