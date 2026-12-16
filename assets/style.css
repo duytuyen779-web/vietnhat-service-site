@@ -64,9 +64,9 @@ p{margin:0 0 1em}
 .hero{position:relative;height:29.05rem;background:var(--navy);overflow:hidden;border-bottom:.15rem solid var(--blue)}
 .slide{position:absolute;inset:0;background-size:cover;background-position:50% 4%;opacity:0;transition:opacity 1s}
 .slide.on{opacity:1}
-.slide.s2{background-position:50% 38%}
-.slide.s3{background-position:50% 30%}
+.slide.s2,.slide.s3{background-color:#04306e;background-size:78% auto;background-repeat:no-repeat;background-position:100% 45%}
 .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,40,92,.97) 0,rgba(4,50,110,.88) 28%,rgba(6,66,138,.45) 48%,rgba(6,70,145,0) 63%)}
+.slide.s2::after,.slide.s3::after{background:linear-gradient(90deg,#04306e 0,#04306e 23%,rgba(4,50,110,.84) 35%,rgba(6,66,138,.35) 49%,rgba(6,70,145,0) 60%)}
 .hero-in{position:relative;padding:5.05rem 0 0 4.75rem;color:#fff}
 .hero h1{color:#fff;font-size:3.72rem;line-height:1.1;font-weight:700;font-stretch:96%;text-transform:uppercase;margin:0 0 .65rem;letter-spacing:-.003em}
 .hero h1 span{color:var(--or2);letter-spacing:.042em}
@@ -237,7 +237,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(11,74,148,.2);bor
   .sub{display:block;position:static;box-shadow:none;padding:0 0 0 1rem}
   .hero{height:auto;min-height:27rem}
   .slide{background-position:78% 0!important}
-  .slide::after{background:linear-gradient(180deg,rgba(3,52,112,.9) 0,rgba(3,58,124,.72) 60%,rgba(3,58,124,.35) 100%)}
+  .slide.s2,.slide.s3{background-size:cover;background-position:50% 40%!important}
+  .slide::after,.slide.s2::after,.slide.s3::after{background:linear-gradient(180deg,rgba(3,52,112,.9) 0,rgba(3,58,124,.72) 60%,rgba(3,58,124,.35) 100%)}
   .hero-in{padding:2.6rem 1.2rem 4rem}
   .hero h1{font-size:clamp(1.6rem,7.2vw,3rem)}
   .hero-in p{font-size:1.15rem}
