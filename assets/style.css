@@ -157,6 +157,9 @@ details p{color:var(--muted)}
 .proj img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .proj figcaption{padding:14px 18px;color:var(--muted);font-size:.95rem}
 .proj figcaption b{display:block;color:var(--navy)}
+.proj{position:relative}
+.proj .badge{position:absolute;top:10px;left:10px;background:rgba(10,45,92,.88);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.02em;padding:3px 10px;border-radius:999px}
+.proj-note{text-align:center;color:var(--muted);font-size:.93rem;margin:-14px 0 22px}
 
 /* Trang trong */
 .page-head{background:linear-gradient(120deg,var(--navy),var(--navy-2) 70%,#1a67c4);color:#fff;padding:52px 0 44px}
